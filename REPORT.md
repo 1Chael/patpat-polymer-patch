@@ -6,7 +6,7 @@
 - **Base mod:** PatPat Fabric `1.3.2+26.2+fabric`, resolved from the official Modrinth Maven artifact `maven.modrinth:dw7LChq9:VIFZrWcO`. Current upstream has since published `1.4.0+26.2+fabric`; this patch still targets 1.3.2 and must be checked against 1.4 before claiming compatibility.
 - **Output jar:** `build/libs/patpat-polymer-0.1.0.jar` (from the clean project copy).
 - **Generated pack:** `polymer/resource_pack.zip` in the isolated test-server directory (outside this copy; port 25603).
-- **Source route:** no pre-existing local Git remote or local Git repository. Searched for PatPat Polymer/`patpatpolymer` patch projects and found no existing patch. Proposed clean private repository: `https://github.com/1Chael/patpat-polymer-patch`; it has not been created/pushed yet.
+- **Source route:** no pre-existing local Git remote or local Git repository. Searched for PatPat Polymer/`patpatpolymer` patch projects and found no existing patch. Clean private repository created and pushed: [1Chael/patpat-polymer-patch](https://github.com/1Chael/patpat-polymer-patch), branch `main`.
 - **AI disclosure:** user reports almost all code and text were AI-written; user supplied design/direction and a Claude orchestrator/local subagents executed code changes. Modrinth status: **LIKELY REJECTED**, because the project is primarily AI-generated under the user's description.
 
 ## Inventory and upstream
@@ -40,10 +40,10 @@ Upstream PatPat source is [LopyMine/PatPat](https://github.com/LopyMine/PatPat),
 | C3 License/assets | PASS | Patch declared LGPL-3.0-only; upstream PatPat declares LGPL-3.0-only; generated texture/sounds identified in `CREDITS.md`; no other custom artwork. Included upstream LGPL text. |
 | C4 Fresh-clone build | PASS | Detached clone build succeeded with no local base jar; dependency resolved from Modrinth Maven. |
 | C5 Isolated server | PASS | Fabric Loader 0.19.5, MC 26.2, Java 26.0.2 (release target 25); on port 25603 log lists PatPat 1.3.2, Polymer 0.17.5, patch 0.1.0, generated resource pack, and `Done`. No patch stack trace. |
-| C6 Redaction | UNTESTED | Clean source copy excludes old logs/world/player files; final file/history/jar scan is still pending. |
+| C6 Redaction | PASS | Fresh clean copy/history scanned, and built jar entries/content searched. No home path, OS username/email, host, secrets, logs, worlds, server/player files, IDE files, base jar or local notes found. The public GitHub handle in the repository URL is intentional; required upstream attribution/license text remains. |
 | C7 Project files | PASS | README, LICENSE, CHANGELOG, .gitignore and CREDITS are present. |
 | C8 Listing | PASS | `LISTING.md` has all requested fields and honest AI/derivative disclosures. |
-| C9 Private GitHub route | UNTESTED | Repo not created/pushed yet; final scan remains. |
+| C9 Private GitHub route | PASS | Private repo `https://github.com/1Chael/patpat-polymer-patch`, branch `main`; clean initial commit authored/committed with the GitHub noreply address. |
 | P1 Content inventory | PASS | Full inventory above; no custom registries/content except virtual hand display. |
 | P2 Item model IDs | PASS | Pack checker found all five `patpatpolymer:pat_0..4` model references. |
 | P3 Optional registries | N/A | Patch adds no SYNCED+MODDED registry entries. |
@@ -99,4 +99,4 @@ Use a disposable local Fabric 26.2 server with Fabric API, Polymer 0.17.5+26.2, 
 - Generated test pack: isolated test-server `polymer/resource_pack.zip` (outside the repository)
 - Listing: `LISTING.md`
 - Isolated test server directory: sibling `.local/test-server-25603` (not part of publication copy)
-- Private repository: not yet created; proposed `https://github.com/1Chael/patpat-polymer-patch`.
+- Private repository: `https://github.com/1Chael/patpat-polymer-patch`, branch `main`.
